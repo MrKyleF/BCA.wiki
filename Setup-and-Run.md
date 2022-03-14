@@ -1,6 +1,6 @@
 1. Download and install Anaconda:
-https://www.anaconda.com/?gclid=Cj0KCQiAybaRBhDtARIsAIEG3km24MECGfqYKbJQTF-2VMn4CSgGmq8LRZYgxUWsJgbOgmpFxSd-ZX4aAse0EALw_wcB
-Video: (Only need up to 2 minute mark) https://www.youtube.com/watch?v=mIB7IZFCE_k
+a) Download Link: https://www.anaconda.com/?gclid=Cj0KCQiAybaRBhDtARIsAIEG3km24MECGfqYKbJQTF-2VMn4CSgGmq8LRZYgxUWsJgbOgmpFxSd-ZX4aAse0EALw_wcB
+b) Video: (Only need up to 2 minute mark) https://www.youtube.com/watch?v=mIB7IZFCE_k
 
 2. Create Anaconda Environment:
 conda create -n (name) python=3.9
