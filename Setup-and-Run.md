@@ -6,11 +6,13 @@ b) Video: (Only need up to 2 minute mark) https://www.youtube.com/watch?v=mIB7IZ
 
 2. Create Anaconda Environment:
 conda create -n (name) python=3.9
+
 (replace (name) with name for environment)
 
 3. Install Kernel 
 pip install ipykernel
 python -m ipykernel install --user --name (name) --display-name "(name)"
+
 (replace (name) with name for environment)
 
 4. Install packages
