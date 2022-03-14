@@ -12,26 +12,29 @@ python -m ipykernel install --user --name (name) --display-name "(name)"
 (replace (name) with name for environment)
 
 4. Install packages
-#Environment Installs
 
-#Flight Radar API
+a) Flight Radar API:
 pip install FlightRadarAPI
 
-#Twitter API
+b) Twitter API:
 pip install twython
 
-#Cartopy API
+c) Cartopy API:
 conda install -c conda-forge cartopy
 
-#Matplotlib
+d) Matplotlib
 pip install matplotlib
 
-#Lookup Coordinates Location
+e) Lookup Coordinates Location
 pip install geopy
 pip install reverse-geocode
 
-#Save Data
+d) Save Data
 pip install pickle-mixin
+
+5. Clean Up
+a) Must either enter twiter data or remove twitter section
+b) Add display function to see on your computer
 
 
 5. Run:
